@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MovieScope</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/bootstrap.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Sen:wght@400..800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- navbar section -->
+    <section class="nav">
+        <div class="navbar-container">
+            <div class="logo-container">
+              <h1 class="logo">
+              <a href="../html/index.html">MovieScope</a>
+            </h1>
+            </div>
+            <div class="menu-container">
+                <ul>
+                    <li class="bold"> <a href="#carouselExampleIndicators">Home</a> </li>
+                    <li> <a href="#movie">Movie</a></li>
+                    <li> <a href="#series">Series</a></li>
+                    <li><a href="#trends">Trends</a></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+  <!--end of navbar section -->
+
+  <!--the start of the main container section -->
+    <section class="main-container">
+        <div class="content-container1">
+          <!--the start of the Home section -->
+            <div id="carouselExampleIndicators" class="carousel slide">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <video src="../videos/spiderman.mp4" class="object-fit-fill w-100 " autoplay muted loop></video>
+    </div>
+    <div class="carousel-item">
+      <video src="../videos/wednesday.mp4" class="object-fit-fill w-100 " autoplay muted loop></video>
+    </div>
+    <div class="carousel-item">
+  <video src="../videos/dragon.mp4" class="object-fit-fill w-100 " autoplay muted loop></video>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+  </button>
+</div>
+  <section class="home-section">
+    <div>
+        <h1>Welcome to MovieScope</h1>
+        <p>Discover top movies, honest reviews, and trending trailers — all in one place.</p>
+    </div>
+</section>
+<!--the end of the Home section -->
+
+<!-- the start of movies section -->
+<section id="movie" >
+    <h1 class="font">The Movies</h1>
+<div class=" row gap-3">
+
+  <!-- the dragon card-->
+      <div class="col-lg-2 col-md-5">
+        <div class="card border-danger mb-3 image-container" style="max-width: 252px;" >
+    <img width="250px" src="../images/dragon.webp" class=" rounded mx-auto d-block" alt="...">
+    <button class="hover-button"><a href="../html/page1.html">About</a></button>
+  <div class="card-body text-danger">
+    <h5 class="card-title">overview</h5>
+    <p class="card-text">On the rugged isle of Berk, where Vikings and dragons have long been enemies, Hiccup defies tradition by befriending Toothless, a feared Night Fury. Their unlikely bond reveals the true nature of dragons and challenges the core beliefs of Viking society.</p>
+  </div>
+        </div>
+    </div>
+
+    <!-- the rick and morty card-->
+        <div class="col-lg-2 col-md-5">
+        <div class="card border-danger mb-3 image-container" style="max-width: 252px;" >
+    <img width="250px" src="../images/ricky and morty.webp" class="rounded mx-auto d-block" alt="...">
+    <button class="hover-button"><a href="../html/page2.html">About</a></button>
+  <div class="card-body text-danger">
+    <h5 class="card-title">overview</h5>
+    <p class="card-text">Rick, a reckless but brilliant inventor, drags his grandson Morty into wild adventures across space and bizarre dimensions. These chaotic journeys add to Morty's struggles at home and push him to face realities far beyond his age.</p>
+  </div>
+        </div>
+    </div>
+
+    <!-- the wednesday card-->
+        <div class="col-lg-2 col-md-5">
+        <div class="card border-danger mb-3 image-container" style="max-width: 252px;" >
+    <img width="250px" src="../images/wednesday.webp" class="rounded mx-auto d-block" alt="...">
+    <button class="hover-button"><a href="../html/page3.html">About</a></button>
+  <div class="card-body text-danger">
+    <h5 class="card-title">overview</h5>
+    <p class="card-text">Wednesday Addams is sent to Nevermore Academy, a strange boarding school where she hones her psychic powers, uncovers a deadly mystery tied to her family's past, and navigates dark secrets and while navigating her new relationships.</p>
+  </div>
+        </div>
+    </div>
+
+    <!-- the final destination card-->
+        <div class="col-lg-2 col-md-5">
+        <div class="card border-danger mb-3 image-container" style="max-width: 252px;" >
+    <img width="250px" src="../images/final destination.webp" class="rounded mx-auto d-block" alt="...">
+    <button class="hover-button"><a href="../html/page4.html">About</a></button>
+  <div class="card-body text-danger">
+    <h5 class="card-title">overview</h5>
+    <p class="card-text">Final Destination (BLOODINES) Plagued by a violent recurring nightmare, college student Stefanie heads home to track down the one person who might be able to break the cycle and save her family from the grisly demise that inevitably awaits them all.</p>
+  </div>
+        </div>
+    </div>
+
+    <!-- the superman card-->
+        <div class="col-lg-2 col-md-5">
+        <div class="card border-danger mb-3 image-container" style="max-width: 252px;" >
+    <img width="250px" src="../images/SUPERMAN.webp" class="rounded mx-auto d-block" alt="...">
+    <button class="hover-button"><a href="../html/page5.html">About</a></button>
+  <div class="card-body text-danger">
+    <h5 class="card-title">overview</h5>
+    <p class="card-text">Superman, a journalist in Metropolis, embarks on a journey to reconcile his Kryptonian heritage with his human upbringing as Clark Kent. Along the way, he protects the city from powerful threats, struggles with his dual identity.</p>
+  </div>
+        </div>
+    </div>
+
+    <!-- the mission impossible card-->
+        <div class="col-lg-2 col-md-5">
+        <div class="card border-danger mb-3 image-container " style="max-width: 252px;" >
+    <img width="250px" src="../images/MISSION IMPOSSIBLE.webp" class="rounded mx-auto d-block" alt="...">
+    <button class="hover-button"><a href="../html/page6.html">About</a></button>
+  <div class="card-body text-danger">
+    <h5 class="card-title">overview</h5>
+    <p class="card-text"> (MISSION IMPOSSIBLE) Ethan Hunt and his team race to stop a dangerous AI called the Entity, which has infiltrated global intelligence networks. With new allies and a ghost from his past on his trail, Hunt must act fast to prevent the world from changing forever.</p>
+  </div>
+        </div>
+    </div>
+
+    <!-- the F1 card-->
+        <div class="col-lg-2 col-md-5">
+        <div class="card border-danger mb-3 image-container " style="max-width: 252px;" >
+    <img width="250px" src="../images/F1.webp" class="rounded mx-auto d-block" alt="...">
+    <button class="hover-button"><a href="../html/page7.html">About</a></button>
+  <div class="card-body text-danger">
+    <h5 class="card-title">overview</h5>
+    <p class="card-text"> Racing legend Sonny Hayes is coaxed out of retirement to lead a struggling Formula 1 team and mentor a talented but hotheaded young driver. Facing fierce rivals and the pressures of the sport he once left behind, Sonny chases one last chance at glory.</p>
+  </div>
+        </div>
+    </div>
+
+    <!-- the lilo and stitch card-->
+        <div class="col-lg-2 col-md-5">
+        <div class="card border-danger mb-3 image-container " style="max-width: 252px;" >
+    <img width="250px" src="../images/lilo and stitch.webp" class="rounded mx-auto d-block" alt="...">
+    <button class="hover-button"><a href="../html/page8.html">About</a></button>
+  <div class="card-body text-danger">
+    <h5 class="card-title">overview</h5>
+    <p class="card-text"> The funny and heartwarming story of a spirited Hawaiian girl whose life changes when she befriends a mischievous alien. Together, they go on wild adventures while discovering the true meaning of family, friendship, and belonging.</p>
+  </div>
+        </div>
+    </div>
+
+    <!-- the moana 2 card-->
+        <div class="col-lg-2 col-md-5">
+        <div class="card border-danger mb-3 image-container " style="max-width: 252px;" >
+    <img width="250px" src="../images/Moana 2.webp" class="rounded mx-auto d-block" alt="...">
+    <button class="hover-button"><a href="../html/page9.html">About</a></button>
+  <div class="card-body text-danger">
+    <h5 class="card-title">overview</h5>
+    <p class="card-text">After receiving an unexpected call from her wayfinding ancestors, Moana sets sail alongside Maui and a new crew to the far seas of Oceania. Together, they venture into dangerous, long-lost waters filled with mythical creatures, ancient secrets.</p>
+  </div>
+        </div>
+    </div>
+
+    <!-- the amature card-->
+        <div class="col-lg-2 col-md-5">
+        <div class="card border-danger mb-3 image-container " style="max-width: 252px;" >
+    <img width="250px" src="../images/the amateur.webp" class="rounded mx-auto d-block" alt="...">
+    <button class="hover-button"><a href="../html/page10.html">About</a></button>
+  <div class="card-body text-danger">
+    <h5 class="card-title">overview</h5>
+    <p class="card-text"> After his life is turned upside down when his wife is killed in a brutal London terrorist attack, a brilliant but introverted CIA decoder embarks on a mission and takes matters into his own hands when his supervisors refuse to take action.</p>
+  </div>
+        </div>
+    </div>
+</div>
+</section>
+<!-- the end of movies section -->
+
+<!-- the start of series section -->
+<section id="series" >
+    <h1 class="font">The Series</h1>
+<div class=" row gap-3">
+
+  <!-- the black mirror card-->
+      <div class="col-lg-2 col-md-5">
+        <div class="card border-danger mb-3 image-container" style="max-width: 252px;" >
+    <img width="250px" src="../images/black mirror.webp" class=" rounded mx-auto d-block" alt="...">
+    <button class="hover-button"><a href="../html/page11.html">About</a></button>
+  <div class="card-body text-danger">
+    <h5 class="card-title">overview</h5>
+    <p class="card-text">Twisted tales run wild in this mind-bending anthology series that reveals humanity's worst traits, greatest innovations and more.</p>
+  </div>
+        </div>
+    </div>
+
+    <!-- the braking bad card-->
+        <div class="col-lg-2 col-md-5">
+        <div class="card border-danger mb-3 image-container" style="max-width: 252px;" >
+    <img width="250px" src="../images/braking bad.webp" class="rounded mx-auto d-block" alt="...">
+    <button class="hover-button"><a href="../html/page12.html">About</a></button>
+  <div class="card-body text-danger">
+    <h5 class="card-title">overview</h5>
+    <p class="card-text">Walter White, a New Mexico chemistry teacher with Stage III cancer, enters the drug trade to secure his family’s future.</p>
+  </div>
+        </div>
+    </div>
+
+    <!-- the dexter card-->
+        <div class="col-lg-2 col-md-5">
+        <div class="card border-danger mb-3 image-container" style="max-width: 252px;" >
+    <img width="250px" src="../images/dexter.webp" class="rounded mx-auto d-block" alt="...">
+    <button class="hover-button"><a href="../html/page13.html">About</a></button>
+  <div class="card-body text-danger">
+    <h5 class="card-title">overview</h5>
+    <p class="card-text">Dexter Morgan, a blood spatter analyst for Miami Metro Police, secretly lives as a serial killer targeting criminals who escape justice.</p>
+  </div>
+        </div>
+    </div>
+
+    <!-- the friends card-->
+        <div class="col-lg-2 col-md-5">
+        <div class="card border-danger mb-3 image-container" style="max-width: 252px;" >
+    <img width="250px" src="../images/friends.webp" class="rounded mx-auto d-block" alt="...">
+    <button class="hover-button"><a href="../html/page14.html">About</a></button>
+  <div class="card-body text-danger">
+    <h5 class="card-title">overview</h5>
+    <p class="card-text">Six young New Yorkers navigate life’s struggles, finding comfort and support in their friendship as the perfect escape from life’s pressures.</p>
+  </div>
+        </div>
+    </div>
+
+    <!-- the Squid game card-->
+        <div class="col-lg-2 col-md-5">
+        <div class="card border-danger mb-3 image-container" style="max-width: 252px;" >
+    <img width="250px" src="../images/squid game.webp" class="rounded mx-auto d-block" alt="...">
+    <button class="hover-button"><a href="../html/page15.html">About</a></button>
+  <div class="card-body text-danger">
+    <h5 class="card-title">overview</h5>
+    <p class="card-text">Hundreds of desperate players join a series of deadly children’s games, risking their lives for a massive, life-changing prize.</p>
+  </div>
+        </div>
+    </div>
+
+    <!-- the stranger things card-->
+        <div class="col-lg-2 col-md-5">
+        <div class="card border-danger mb-3 image-container " style="max-width: 252px;" >
+    <img width="250px" src="../images/stranger things.webp" class="rounded mx-auto d-block" alt="...">
+    <button class="hover-button"><a href="../html/page16.html">About</a></button>
+  <div class="card-body text-danger">
+    <h5 class="card-title">overview</h5>
+    <p class="card-text"> When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces, and one strange little girl.</p>
+  </div>
+        </div>
+    </div>
+
+    <!-- the good dr card-->
+        <div class="col-lg-2 col-md-5">
+        <div class="card border-danger mb-3 image-container " style="max-width: 252px;" >
+    <img width="250px" src="../images/the good dr.webp" class="rounded mx-auto d-block" alt="...">
+    <button class="hover-button"><a href="../html/page17.html">About</a></button>
+  <div class="card-body text-danger">
+    <h5 class="card-title">overview</h5>
+    <p class="card-text"> Shaun Murphy, a gifted surgeon with autism, joins a prestigious hospital, using his skills to save lives and earn his colleagues’ respect.</p>
+  </div>
+        </div>
+    </div>
+
+    <!-- the Vampire Diares card-->
+        <div class="col-lg-2 col-md-5">
+        <div class="card border-danger mb-3 image-container " style="max-width: 252px;" >
+    <img width="250px" src="../images/the vampire diares.webp" class="rounded mx-auto d-block" alt="...">
+    <button class="hover-button"><a href="../html/page18.html">About</a></button>
+  <div class="card-body text-danger">
+    <h5 class="card-title">overview</h5>
+    <p class="card-text">The story of two Two vampire brothers become obsessed with the same girl, who resembles a ruthless vampire they loved in 1864.</p>
+  </div>
+        </div>
+    </div>
+
+    <!-- the outer banks card-->
+        <div class="col-lg-2 col-md-5">
+        <div class="card border-danger mb-3 image-container " style="max-width: 252px;" >
+    <img width="250px" src="../images/outer banks.webp" class="rounded mx-auto d-block" alt="...">
+    <button class="hover-button"><a href="../html/page19.html">About</a></button>
+  <div class="card-body text-danger">
+    <h5 class="card-title">overview</h5>
+    <p class="card-text">A tight-knit group of teens unearths a long-buried secret, setting off a chain of illicit events that takes them on an adventure they'll never forget.</p>
+  </div>
+        </div>
+    </div>
+
+    <!-- the anne with an E card-->
+        <div class="col-lg-2 col-md-5">
+        <div class="card border-danger mb-3 image-container " style="max-width: 252px;" >
+    <img width="250px" src="../images/anne with an E.webp" class="rounded mx-auto d-block" alt="...">
+    <button class="hover-button"><a href="../html/page20.html">About</a></button>
+  <div class="card-body text-danger">
+    <h5 class="card-title">overview</h5>
+    <p class="card-text">In 1890s, 13-year-old orphan Anne is sent by mistake to live with an elderly woman and her brother, transforming their lives and town with her spirit.</p>
+  </div>
+        </div>
+    </div>
+</div>
+</section>
+<!-- the end of series section -->
+
+<!-- the start of Trends section -->
+<section id="trends" >
+    <h1 class="font">TRENDS (this week)</h1>
+<div class=" row gap-3">
+
+  <!-- the Jurassic World Rebirth card-->
+      <div class="col-lg-2 col-md-5">
+        <div class="card border-success mb-3 image-container" style="max-width: 252px;" >
+    <img width="250px" src="../images/Jurassic World Rebirth.webp" class=" rounded mx-auto d-block" alt="...">
+    <button class="hover-button"><a href="../html/page21.html">About</a></button>
+  <div class="card-body text-success">
+    <h5 class="card-title">overview</h5>
+    <p class="card-text">Five years after Jurassic World Dominion, Zora Bennett leads a mission to recover dinosaur genetic material, only to uncover a deadly secret when a stranded family crosses their path.</p>
+  </div>
+        </div>
+    </div>
+
+    <!-- the weapons card-->
+        <div class="col-lg-2 col-md-5">
+        <div class="card border-success mb-3 image-container" style="max-width: 252px;" >
+    <img width="250px" src="../images/Weapons.webp" class="rounded mx-auto d-block" alt="...">
+    <button class="hover-button"><a href="../html/page22.html">About</a></button>
+  <div class="card-body text-success">
+    <h5 class="card-title">overview</h5>
+    <p class="card-text">When all but one child from the same class mysteriously vanish on the same night at exactly the same time, a community is left questioning who or what is behind their disappearance.</p>
+  </div>
+        </div>
+    </div>
+
+    <!-- the WEDNESDAY card-->
+        <div class="col-lg-2 col-md-5">
+        <div class="card border-success mb-3 image-container" style="max-width: 252px;" >
+    <img width="250px" src="../images/wednesday.webp" class="rounded mx-auto d-block" alt="...">
+    <button class="hover-button"><a href="../html/page3.html">About</a></button>
+  <div class="card-body text-success">
+    <h5 class="card-title">overview</h5>
+    <p class="card-text">Wednesday Addams is sent to Nevermore Academy, a strange boarding school where she hones her psychic powers, uncovers a deadly mystery tied to her family, and navigates dark relationships.</p>
+  </div>
+        </div>
+    </div>
+
+    <!-- the pich up card-->
+        <div class="col-lg-2 col-md-5">
+        <div class="card border-success mb-3 image-container" style="max-width: 252px;" >
+    <img width="250px" src="../images/THE PICK UP.webp" class="rounded mx-auto d-block" alt="...">
+    <button class="hover-button"><a href="../html/page23.html">About</a></button>
+  <div class="card-body text-success">
+    <h5 class="card-title">overview</h5>
+    <p class="card-text">A routine cash pickup unexpectedly takes a wild turn when mismatched armored truck drivers Russell and Travis are ambushed by ruthless criminals led by savvy mastermind Zoe.</p>
+  </div>
+        </div>
+    </div>
+
+    <!-- the foundation card-->
+        <div class="col-lg-2 col-md-5">
+        <div class="card border-success mb-3 image-container" style="max-width: 252px;" >
+    <img width="250px" src="../images/foundation.webp" class="rounded mx-auto d-block" alt="...">
+    <button class="hover-button"><a href="../html/page24.html">About</a></button>
+  <div class="card-body text-success">
+    <h5 class="card-title">overview</h5>
+    <p class="card-text">Follow a brave band of determined exiles on their monumental journey to save humanity and rebuild civilization amid the chaotic and perilous fall of the Galactic Empire.</p>
+  </div>
+        </div>
+    </div>
+        </div>
+      </section>
+      <!-- the end of Trends section -->
+      <!-- the start of footer section -->
+      <footer class="footer">
+        <div>
+          <h1 class="logo"><a href="../html/index.html"> MovieScope</a></h1>
+        </div>
+        <p>Building the future, one page at a time.</p>
+        <div class="contact-me">
+          <h1 class="contact">contact me:</h1>
+          <ul>
+            <li><a href="https://www.linkedin.com/in/hana-emad-ba7066314/" target="_blank">LinkedIn</a></li>
+            <li><a href="mailto:hanahanaemad2019@gmail.com">Email</a></li>
+            <li><a href="https://github.com/hana200000" target="_blank">GetHub</a></li>
+          </ul>
+        </div>
+      </footer>
+      <!-- the end of footer section -->
+        </div>
+      </section>
+      <!--the end of the main container section -->
+    
+    <script src="../js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
